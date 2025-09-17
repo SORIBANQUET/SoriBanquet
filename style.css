@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap');
+
+body{
+    font-family: "Sofia Sans", sans-serif;
+    width: 100%;
+    background: linear-gradient(to right, red , black) ;
+}
+
+.header{
+    display: flex;
+    background-color: #000000;
+    box-shadow: 0px 0px 8px rgb(255, 255, 255);
+    z-index: 100;
+
+}
+
+.header__container{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.header__nav{
+    margin: 0px 200px;
+}
+
+.header__img{
+    width: 17%;
+    padding: 20px 10px;
+    
+}
+
+.header__nav ul{
+    display: flex ;
+    color: aliceblue;
+    font-size: 20px;
+    gap:30px;
+}
+
+.number{
+    display: flex;
+    color: aliceblue;
+    font-size: 20px;
+}
+
+
+@media screen and ( max-width:420px) {
+    body{
+    font-family: "Sofia Sans", sans-serif;
+    width: 100%;
+    background: linear-gradient(to left, rgb(226, 27, 27) , rgb(2, 0, 0)) ;
+}
+
+.header{
+    display: flex;
+    background-color: #000000;
+    box-shadow: 0px 0px 8px rgb(255, 255, 255);
+    z-index: 100;
+
+}
+
+.header__container{
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill , 420px);
+    justify-content: center;
+    justify-items: center;
+    margin: 0 auto;
+}
+
+.header__nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        margin-top: 20px;
+}
+
+.header__img{
+    width: 50%;
+    padding: 2px
+    
+}
+
+.header__nav ul{
+    display: flex;
+    font-size: 15px;
+    align-items: center;
+    padding: 0px 15px;
+}
+
+.number{
+    font-size: 15px;
+    margin: 30px 0px;
+}
+}
